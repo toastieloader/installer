@@ -1,0 +1,26 @@
+# Changelog
+
+## 1.0.11
+
+- The loader and the CLI now get a folder each, `loader` and `cli`, inside the
+  folder you pick. They used to share one folder, where Windows treated
+  `Toastie.exe` and `toastie.exe` as the same file: installing both left only the
+  CLI, and the Start menu shortcut opened a program that did nothing.
+- A `mods` folder from an older install moves next to the loader, so the mods in
+  it keep loading.
+- The CLI folder goes on PATH instead of the install folder, and the old entry
+  is taken back off.
+
+## 1.0.10
+
+- The install is listed in Settings, Apps, Installed apps as Toastie Loader, so
+  its three dots menu can uninstall it.
+- Uninstalling asks first, then removes the shortcuts, the PATH entry, the folder
+  and the mods, and the entry itself. If the game is running it says to close it
+  and keeps the entry so Uninstall can be pressed again.
+
+## 1.0.0
+
+- First release. Installs the newest Toastie into Program Files, adds a Start
+  menu shortcut, and offers a desktop shortcut.
+- No console window.

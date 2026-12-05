@@ -1,0 +1,10 @@
+# Closed source. The repo publishes the setup exe only.
+src/
+scripts/
+package.json
+package-lock.json
+node_modules/
+build/
+
+# The exe is a release asset: it is over GitHub's 100 MB per-file git limit.
+dist/
