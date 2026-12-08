@@ -12,7 +12,9 @@ That is the whole thing.
 
 ## What it does
 
-1. Downloads the newest `Toastie.exe` from the [loader releases](https://github.com/toastieloader/toastie/releases).
+1. Downloads the newest Toastie from the [loader releases](https://github.com/toastieloader/toastie/releases),
+   as the compressed `Toastie.zip` (about 40 MB) rather than the 100 MB exe,
+   and unpacks it. A release without the zip is fetched as the plain exe.
 2. Puts it in `%LOCALAPPDATA%\Toastie\loader`, inside your own user folder, with
    a `mods` folder next to it. Nothing asks for an administrator password.
 3. Creates a shortcut in your Start menu called Toastie. There is a tick box for

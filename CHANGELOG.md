@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.12
+
+- The window is smaller and plainer: the mark, one folder row, two shortcut
+  ticks and the button. The box with three tick rows and the separate close
+  button are gone.
+- The download shows what it is doing: a real percentage, how many megabytes
+  have arrived, the speed and the time left, instead of a bar that only slid
+  along for the whole wait.
+- Toastie is fetched as a compressed file and unpacked in place, about 40 MB
+  instead of 100 MB. A release without that file falls back to the plain one.
+- Closing the window during a download cancels it and leaves the window ready
+  again, instead of closing over a transfer that kept going.
+
 ## 1.0.11
 
 - The loader and the CLI now get a folder each, `loader` and `cli`, inside the
